@@ -4,6 +4,8 @@ My grandpa threw away his hearing aid because it was too loud. So I built one th
 
 Two microphones pick up the sound around you, an ESP32 processes it, and two small transducers vibrate it into the bone behind your ears.
 
+![Front of the board with both transducers connected](images/front.jpg)
+
 ## How it works
 
 ```
@@ -37,6 +39,10 @@ The mics and amps share the same two clock lines.
 | GND | GND on everything |
 
 Left mic: L/R pin to GND. Right mic: L/R pin to 3V3.
+
+The other side of the board, where the magic (spaghetti) happens:
+
+![Back of the board with the hand-soldered wiring](images/back.jpg)
 
 ## Code
 
